@@ -1,0 +1,21 @@
+{
+  "name": "watch-market-tracker",
+  "version": "1.0.0",
+  "description": "Layer\tTech\r Database\tSQLite\r ORM\tSQLAlchemy\r Backend logic\tPython\r API\tFastAPI\r Data generation\tPython scripts\r Testing\tPytest\r Frontend\tReact + Vite\r Charts\tChart.js\r HTTP client\tAxios",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aszpire/Watch-Market-Tracker-App.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Aszpire/Watch-Market-Tracker-App/issues"
+  },
+  "homepage": "https://github.com/Aszpire/Watch-Market-Tracker-App#readme"
+}
